@@ -183,7 +183,7 @@ status: complete
 block_reason: null
 block_message: null
 agent: "clyro-scan skill"
-commit_sha: "3d30761dfa89ce9f1af15048edd81c2c9c227cc5"
+commit_sha: "adfd16f2e9bdd2c4ebbd225d751bda11340a6232"
 scan_mode: fix
 confidence: high
 schema_version: 1
